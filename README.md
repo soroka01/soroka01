@@ -30,4 +30,10 @@
       </td>
     </tr>
   </table>
+  <a href="https://tokscale.ai/u/soroka01">
+    <img
+      src="https://tokscale.ai/api/embed/soroka01/svg?graph=1"
+      alt="Claude Code and Codex token usage"
+    />
+  </a>
 </div>
